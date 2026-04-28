@@ -20,7 +20,7 @@ public class PincheScript : MonoBehaviour
             rotationSpeed = 3f;
         }
         if(Input.GetKeyUp(KeyCode.Space)){
-rotationSpeed = 0f;
+            rotationSpeed = 0f;
         }
         transform.Rotate(0,rotationSpeed,0);
     }

@@ -291,7 +291,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 100000, guid: 5a7d3f4dcce376c419d2f6ce126f9463, type: 3}
       propertyPath: m_Name
-      value: Pinche_4C
+      value: Pinche_4C_Ferro
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: 5a7d3f4dcce376c419d2f6ce126f9463, type: 3}
       propertyPath: m_LocalPosition.x
